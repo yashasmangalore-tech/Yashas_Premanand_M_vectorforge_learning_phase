@@ -3,9 +3,11 @@ A small in-memory vector search engine in C++17. It stores vectors, finds the
 top-k closest ones using L2, Cosine or Dot Product distance, and logs every
 change to disk so the data can be recovered after a restart.
 No external libraries are needed, only a C++17 compiler.
+
 Requirements
 A C++17 compiler: `g++` 7+ / `clang++` 5+ / MSVC 2017+
 (Optional) CMake 3.10+
+
 Build and run
 Option A: plain g++ (simplest)
 ```bash
